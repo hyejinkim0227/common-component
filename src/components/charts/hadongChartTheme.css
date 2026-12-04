@@ -1,0 +1,21 @@
+[data-hadong-chart-theme='dark'] {
+  --dash-bg-area: #1a1a1a;
+  --dash-bg-border-area: #313334;
+  --dash-bg-dim: rgba(0, 0, 0, 0.7);
+  --dash-text-base: #eeeeee;
+  --dash-text-caption: #737579;
+  --dash-primary-blue: #0a70d6;
+  --dash-error: #ed673e;
+  --dash-warning: #ffd138;
+  --dash-success: #2fc151;
+  --dash-chart-grid: #313334;
+  --dash-chart-blue-start: #0a70d6;
+  --dash-chart-blue-end: #053b70;
+  --dash-chart-red-start: #ed673e;
+  --dash-chart-red-end: #441e13;
+  --dash-chart-green-start: #2fc151;
+  --dash-chart-green-end: #0a2d12;
+  --dash-chart-area-red: #ff574e;
+  --dash-chart-area-yellow: #ffc244;
+  --dash-chart-area-green: #3abf59;
+}

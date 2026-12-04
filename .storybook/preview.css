@@ -1,0 +1,4 @@
+/* 넓은 화면(designWidth) 스토리가 있는 Docs 페이지는 본문 최대 너비(1000px) 제한을 풉니다. */
+.sbdocs.sbdocs-content:has([data-fit-story]) {
+  max-width: none;
+}

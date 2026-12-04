@@ -1,0 +1,27 @@
+:root,
+[data-color='blue'] {
+  /* 메인 컬러 팔레트 (Blue, 기본값) */
+  --color-main-100: #f7faff;
+  --color-main-200: #d6e9ff;
+  --color-main-300: #afd5ff;
+  --color-main-400: #71b5fc;
+  --color-main-500: #429bf4;
+  --color-main-600: #1f82e6;
+  --color-main-700: #0a70d6;
+  --color-main-800: #0055af;
+  --color-main-900: #013f80;
+  --color-main-bk: #012847;
+}
+[data-theme='dark'],
+[data-theme='dark'] [data-color='blue'] {
+  --color-main-100: #012847;
+  --color-main-200: #013f80;
+  --color-main-300: #0055af;
+  --color-main-400: #0a70d6;
+  --color-main-500: #1f82e6;
+  --color-main-600: #429bf4;
+  --color-main-700: #71b5fc;
+  --color-main-800: #afd5ff;
+  --color-main-900: #d6e9ff;
+  --color-main-bk: #f7faff;
+}

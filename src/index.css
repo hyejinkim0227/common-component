@@ -1,0 +1,278 @@
+@import '@/assets/fonts/pretendard/font.css';
+@import '@/assets/theme/blue.css';
+@import '@/assets/theme/red.css';
+@import '@/assets/theme/dashboard.css';
+
+:root {
+  color-scheme: light dark;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --color-gray-100: #f8f8f8;
+  --color-gray-120: #eff4fa;
+  --color-gray-150: #f4f4f4;
+  --color-gray-200: #eeeeee;
+  --color-gray-250: #d9d9d9;
+  --color-gray-300: #e0e0e0;
+  --color-gray-400: #cacbcc;
+  --color-gray-500: #acafb2;
+  --color-gray-600: #8d9093;
+  --color-gray-700: #737579;
+  --color-gray-800: #4f5155;
+  --color-gray-900: #313334;
+
+  --color-gray-bk: #1a1a1a;
+  --color-overlay: rgba(26, 26, 26, 0.4);
+  --text-base: #222222;
+  --color-white: #ffffff;
+  --color-black: #000000;
+
+  /* 주컬러 */
+  --color-primary: var(--color-main-600); /* 기본 : #de0012*/
+  --color-primary-light: var(--color-main-100); /* 배경-연하게 : #fff5f6*/
+  --color-primary-dark: var(--color-main-900); /* 강조-진하게 : #7f0309*/
+
+  /* 기타 */
+  --color-error: #ff574e; /* 취소, 에러, 위험 */
+  --color-warning: #ffc244; /* 주의, 경고 */
+  --color-success: #3abf59; /* 성공, 완료 */
+
+  --color-background: var(--color-gray-100); /* 배경(기본,테이블 th) */
+  --color-border-table: var(--color-gray-300); /* 라인 (테이블, 트리뷰) */
+  --color-border: var(--color-gray-400); /* 라인 (폼 컴포넌트, 컨텐츠 box) */
+  --color-border-dark: var(
+    --color-gray-800
+  ); /* 라인강조 (폼 컴포넌트 포커스, 테이블) */
+
+  --color-title: var(--color-gray-bk); /* 타이틀 */
+  --color-font: var(--text-base); /* 기본 */
+  --color-placeholder: var(--color-gray-500); /* 플레이스홀더, empty */
+  --color-font-light: var(--color-gray-600); /* 가이드, footer */
+
+  --font-family: 'Pretendard', sans-serif; /* 기본 글꼴 크기 */
+  --font-size: 0.875rem; /* 기본 글꼴 크기 14px */
+
+  --font-size-xxxl: 2.625rem; /* 42px */
+  --font-size-xxxlarge: 2.375rem; /* 38px */
+  --font-size-xxlarge: 1.875rem; /* xxlarge 30px */
+  --font-size-xlarge: 1.75rem; /* xlarge 28px */
+  --font-size-large: 1.625rem; /* 제목 26px */
+  --font-size-title: 1.5rem; /* 제목 24px */
+  --font-size-subTitleLarge: 1.375rem; /* 소제목보다 큰 22px */
+  --font-size-subTitle: 1.25rem; /* 소제목 20px */
+  --font-size-medium: 1.125rem; /* 18px */
+  --font-size-semiSmall: 1rem; /* 16px */
+  --font-size-small: 0.75rem; /* 상세 폰트 12px */
+  --font-size-xsmall: 0.625rem; /* 상세 폰트 10px */
+
+  --shadow-bg: 0px 3px 6px #bcbcbc29;
+  --shadow-content: 0px 3px 10px #bcbcbc55;
+}
+
+/* 다크 테마 */
+[data-theme='dark'] {
+  --color-gray-100: #1a1a1a;
+  --color-gray-200: #313334;
+  --color-gray-300: #4f5155;
+  --color-gray-400: #737579;
+  --color-gray-500: #8d9093;
+  --color-gray-600: #acafb2;
+  --color-gray-700: #cacbcc;
+  --color-gray-800: #e0e0e0;
+  --color-gray-900: #eeeeee;
+  --color-gray-bk: #f8f8f8;
+  --color-overlay: rgb(248, 248, 248, 0.4);
+  --text-base: var(--color-gray-900);
+  --color-white: #000000;
+  --color-black: #ffffff;
+
+  --shadow-bg: 0px 3px 6px #00000040;
+  --shadow-content: 0px 3px 10px #00000088;
+
+  /* 주컬러 */
+  --color-primary: var(--color-main-400); /* 기본 : #de0012*/
+  --color-primary-light: var(--color-main-100); /* 배경-연하게 : #fff5f6*/
+  --color-primary-dark: var(--color-main-900); /* 강조-진하게 : #7f0309*/
+}
+
+/* Eric Meyer CSS Reset v2.0 */
+html,
+body,
+div,
+span,
+applet,
+object,
+iframe,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+pre,
+a,
+abbr,
+acronym,
+address,
+big,
+cite,
+code,
+del,
+dfn,
+em,
+img,
+ins,
+kbd,
+q,
+s,
+samp,
+small,
+strike,
+strong,
+sub,
+sup,
+tt,
+var,
+b,
+u,
+i,
+center,
+dl,
+dt,
+dd,
+ol,
+ul,
+li,
+fieldset,
+form,
+label,
+legend,
+table,
+caption,
+tbody,
+tfoot,
+thead,
+tr,
+th,
+td,
+article,
+aside,
+canvas,
+details,
+embed,
+figure,
+figcaption,
+footer,
+header,
+hgroup,
+menu,
+nav,
+output,
+ruby,
+section,
+summary,
+time,
+mark,
+audio,
+video,
+button,
+input,
+textarea {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-family: var(--font-family) !important;
+  font-size: 100%;
+  color: inherit;
+  vertical-align: baseline;
+  box-sizing: border-box;
+  background: transparent;
+}
+/* HTML5 display-role reset for older browsers */
+article,
+aside,
+details,
+figcaption,
+figure,
+footer,
+header,
+hgroup,
+menu,
+nav,
+section {
+  display: block;
+}
+html {
+  font-size: 100%;
+}
+
+html.dashboard-scrollbar-gutter {
+  scrollbar-gutter: stable;
+}
+body {
+  font-size: var(--font-size);
+  line-height: 1.2;
+  font-family: var(--font-family);
+  color: var(--color-font);
+  font-weight: 400;
+  font-variation-settings: 'wght' 400;
+  background: var(--color-gray-100);
+}
+ol,
+ul {
+  list-style: none;
+}
+blockquote,
+q {
+  quotes: none;
+}
+blockquote:before,
+blockquote:after,
+q:before,
+q:after {
+  content: '';
+  content: none;
+}
+table {
+  table-layout: fixed;
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+button {
+  line-height: 1;
+  cursor: pointer;
+}
+
+a {
+  text-decoration: none;
+}
+
+@keyframes onAutoFillStart {
+  from {
+  }
+  to {
+  }
+}
+
+input:-webkit-autofill {
+  animation-name: onAutoFillStart;
+  animation-duration: 0.001s;
+  color: var(--color-gray-900);
+  caret-color: var(--color-gray-900);
+  -webkit-box-shadow: 0 0 0 30px var(--color-white) inset;
+  -webkit-text-fill-color: var(--color-gray-900);
+}
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+input:-webkit-autofill:active {
+  transition: background-color 5000s ease-in-out 0s;
+}
+
+pre {
+  white-space: pre-line;
+}

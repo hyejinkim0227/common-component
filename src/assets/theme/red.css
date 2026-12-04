@@ -1,0 +1,26 @@
+/* 메인 컬러 팔레트 (Red) — html 또는 특정 영역에 data-color='red'를 주면 적용됩니다. */
+[data-color='red'] {
+  --color-main-100: #fff5f6;
+  --color-main-200: #fad0d5;
+  --color-main-300: #fca1a9;
+  --color-main-400: #ed6d79;
+  --color-main-500: #e63745;
+  --color-main-600: #de0012;
+  --color-main-700: #c10010;
+  --color-main-800: #a0020b;
+  --color-main-900: #7f0309;
+  --color-main-bk: #570e10;
+}
+[data-theme='dark'][data-color='red'],
+[data-theme='dark'] [data-color='red'] {
+  --color-main-100: #570e10;
+  --color-main-200: #7f0309;
+  --color-main-300: #a0020b;
+  --color-main-400: #c10010;
+  --color-main-500: #de0012;
+  --color-main-600: #e63745;
+  --color-main-700: #ed6d79;
+  --color-main-800: #fca1a9;
+  --color-main-900: #fad0d5;
+  --color-main-bk: #fff5f6;
+}

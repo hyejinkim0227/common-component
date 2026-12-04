@@ -1,0 +1,32 @@
+:root {
+  /* 배경 색상 */
+  --dash-bg-main: #f8f8f8;
+  --dash-bg-white: #ffffff;
+  --dash-bg-gray-light: #eeeeee;
+  --dash-bg-active: #f7faff;
+  --dash-bg-sub-header: rgba(214, 233, 255, 0.5);
+  --dash-bg-blue-pale: #d6e9ff;
+
+  /* 텍스트 색상 */
+  --dash-text-main: #222222;
+  --dash-text-dark: #313334;
+  --dash-text-gray-dark: #4f5155;
+  --dash-text-gray-medium: #8d9093;
+  --dash-text-gray-light: #acafb2;
+
+  /* 테두리 및 라인 색상 */
+  --dash-border-light: #e0e0e0;
+  --dash-line-gray: #cacbcc;
+
+  /* 그림자 */
+  --dash-shadow: rgba(188, 188, 188, 0.33);
+  --dash-shadow-light: rgba(188, 188, 188, 0.2);
+
+  /* 메인 포인트 색상 (블루) */
+  --dash-primary: #1f82e6;
+  --dash-secondary: #429bf4;
+
+  /* 상태 색상 */
+  --dash-success: #3abf59;
+  --dash-error: #ff574e;
+}
