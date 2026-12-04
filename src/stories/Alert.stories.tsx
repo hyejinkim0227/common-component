@@ -25,7 +25,7 @@ export default {
             const handleClick = async () => {
               const result = await Alert(
                 "선택한 메뉴를 삭제 하시겠습니까?",
-                "상위 메뉴 삭제 시 하위 메뉴도 함께 삭제되며, 되돌릴 수 없습니다.",
+                "상위 메뉴 삭제 시 하위 메뉴도 함께 삭제되며,\\n되돌릴 수 없습니다.",
                 { submit: "저장", cancel: "취소" }
               );
             };
@@ -54,7 +54,7 @@ export default {
       control: 'text',
       description: 'Alert()의 두번째 인자로 내용이 됩니다.',
       defaultValue:
-        '상위 메뉴 삭제 시 하위 메뉴도 함께 삭제되며, 되돌릴 수 없습니다.',
+        '상위 메뉴 삭제 시 하위 메뉴도 함께 삭제되며,\n되돌릴 수 없습니다.',
       table: { type: { summary: 'string' } },
     },
     buttons: {
@@ -86,7 +86,7 @@ const Template = (args) => {
 export const 기본값 = Template.bind({});
 기본값.args = {
   title: '선택한 메뉴를 삭제 하시겠습니까?',
-  message: '상위 메뉴 삭제 시 하위 메뉴도 함께 삭제되며, 되돌릴 수 없습니다.',
+  message: '상위 메뉴 삭제 시 하위 메뉴도 함께 삭제되며,\n되돌릴 수 없습니다.',
   buttons: { submit: '저장', cancel: '취소' },
   label: '기본 알림',
 };
