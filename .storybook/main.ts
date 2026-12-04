@@ -12,6 +12,9 @@ const config: StorybookConfig = {
       resolve: {
         alias: { '@': fileURLToPath(new URL('../src', import.meta.url)) },
       },
+      // The GitHub Pages project site lives under /common-component/.
+      // Keep local Storybook development at the root path.
+      base: process.env.GITHUB_ACTIONS ? '/common-component/' : '/',
     }),
 };
 

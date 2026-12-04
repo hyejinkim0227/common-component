@@ -48,3 +48,9 @@ npm run dev
 - 엑셀 일괄 업로드 스토리는 샘플 행을 표시합니다. 주소 검색 스토리의 우편번호 팝업은 Kakao 서비스를 사용합니다.
 - 운영 데이터나 인증 흐름이 필요한 `CodeCheckbox`, `CodeRadio`, `CodeSelect`, `codeTab`, `ContractOrgSearchFilter`, `ContractSelect`, `OrgHierarchySelector`, `Image`, `ResumableFileUpload`는 로컬 카탈로그 범위에서 제외했습니다.
 - Storybook 빌드와 브라우저 미리보기는 동작합니다. `npm run type-check`에는 가져온 원본 컴포넌트와 스토리의 기존 타입 오류가 남아 있습니다.
+
+## 온라인 Storybook
+
+GitHub Pages 배포 주소: https://hyejinkim0227.github.io/common-component/
+
+`main` 브랜치에 푸시하면 GitHub Actions가 Storybook을 빌드해 GitHub Pages에 배포합니다. 저장소 Settings → Pages의 Source가 `GitHub Actions`로 설정되어 있어야 합니다.
