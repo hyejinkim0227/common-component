@@ -6,6 +6,7 @@ import Button from '@/components/common/Button';
 interface TableToolbarProps {
   totalCount: number;
   selectedCount?: number;
+  showCounts?: boolean;
   onDownload?: () => void;
   onAdd?: () => void;
   downloadLabel?: string;
@@ -20,6 +21,7 @@ const countFormat = new Intl.NumberFormat('ko-KR');
 export default function TableToolbar({
   totalCount,
   selectedCount,
+  showCounts = true,
   onDownload,
   onAdd,
   downloadLabel = '엑셀 다운로드',
@@ -30,16 +32,18 @@ export default function TableToolbar({
 }: TableToolbarProps) {
   return (
     <Bar role='group' aria-label='목록 도구'>
-      <Counts role='status'>
-        <span>
-          조회 <strong>{countFormat.format(totalCount)}</strong>건
-        </span>
-        {selectedCount !== undefined && (
+      {showCounts && (
+        <Counts role='status'>
           <span>
-            선택 <strong>{countFormat.format(selectedCount)}</strong>건
+            조회 <strong>{countFormat.format(totalCount)}</strong>건
           </span>
-        )}
-      </Counts>
+          {selectedCount !== undefined && (
+            <span>
+              선택 <strong>{countFormat.format(selectedCount)}</strong>건
+            </span>
+          )}
+        </Counts>
+      )}
       {(onDownload || onAdd || actions) && (
         <Actions>
           {actions}

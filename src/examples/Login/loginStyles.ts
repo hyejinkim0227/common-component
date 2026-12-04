@@ -1,7 +1,5 @@
 import styled, { createGlobalStyle } from 'styled-components';
 
-import constructionBg from '@/assets/login/login_construction.png';
-import managementBg from '@/assets/login/login_management.png';
 import Button from '@/components/common/Button';
 import ScrollBox, {
   scrollBoxScrollbar,
@@ -19,19 +17,13 @@ export const LoginPage = styled.main<{
   min-height: 100vh;
   min-height: 100svh;
   padding: clamp(16px, 2.1vw, 40px);
-  background: var(--color-gray-120)
-    url(${({ $system }) =>
-      $system === 'management' ? managementBg : constructionBg})
-    no-repeat left top / 100% auto;
+  background: var(--color-gray-120);
   color: var(--color-font);
 
   :root[data-theme='dark'] & {
     background: var(--color-background);
   }
 
-  @media (max-width: 900px) {
-    background-image: none;
-  }
 `;
 
 export const LoginColumn = styled.div`
