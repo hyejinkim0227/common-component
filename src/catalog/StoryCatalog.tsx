@@ -52,7 +52,6 @@ const searchAliases: Record<string, string> = {
   NotificationPopup: '센서 경보 알림 팝업',
   PersonWithCompany: '근로자 이름 회사 소속',
   RiskDot: '위험도 상태 점',
-  SelectActionRow: '선택 행 추가 삭제 중복',
   StatusBadge: '승인 반려 상태 배지',
   Accordion: '아코디언 펼치기',
   Breadcrumb: '브레드크럼 현재 위치 메뉴 경로',
