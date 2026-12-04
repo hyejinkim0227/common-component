@@ -122,7 +122,7 @@ export const Default: Story = {
     const [zipCode, setZipCode] = useState(args.zipCode || '');
 
     return (
-      <div style={{ width: '600px' }}>
+      <div style={{ width: '100%', maxWidth: 600 }}>
         <AddressInput
           {...args}
           baseAddress={baseAddress}
@@ -157,7 +157,7 @@ export const WithAddress: Story = {
     const [zipCode, setZipCode] = useState(args.zipCode || '');
 
     return (
-      <div style={{ width: '600px' }}>
+      <div style={{ width: '100%', maxWidth: 600 }}>
         <AddressInput
           {...args}
           baseAddress={baseAddress}
@@ -193,7 +193,7 @@ export const WithError: Story = {
     const [zipCode, setZipCode] = useState(args.zipCode || '');
 
     return (
-      <div style={{ width: '600px' }}>
+      <div style={{ width: '100%', maxWidth: 600 }}>
         <AddressInput
           {...args}
           baseAddress={baseAddress}
@@ -229,7 +229,7 @@ export const Disabled: Story = {
     const [zipCode, setZipCode] = useState(args.zipCode || '');
 
     return (
-      <div style={{ width: '600px' }}>
+      <div style={{ width: '100%', maxWidth: 600 }}>
         <AddressInput
           {...args}
           baseAddress={baseAddress}
@@ -265,7 +265,7 @@ export const Small: Story = {
     const [zipCode, setZipCode] = useState(args.zipCode || '');
 
     return (
-      <div style={{ width: '600px' }}>
+      <div style={{ width: '100%', maxWidth: 600 }}>
         <AddressInput
           {...args}
           baseAddress={baseAddress}
