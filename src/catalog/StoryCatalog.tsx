@@ -53,6 +53,7 @@ const searchAliases: Record<string, string> = {
   PersonWithCompany: '근로자 이름 회사 소속',
   RiskDot: '위험도 상태 점',
   StatusBadge: '승인 반려 상태 배지',
+  ErrorBoundary: '렌더링 오류 예외 화면 복구 재시도',
   Accordion: '아코디언 펼치기',
   Breadcrumb: '브레드크럼 현재 위치 메뉴 경로',
   PageLayout: '페이지 레이아웃 콘텐츠 영역 제목 안내문구 1단 2단 필터형',
