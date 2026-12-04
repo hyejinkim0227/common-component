@@ -71,6 +71,10 @@ export const SystemButton = styled.button`
   font-size: var(--font-size);
   overflow-wrap: anywhere;
 
+  :root[data-theme='dark'] &[aria-pressed='false'] {
+    background: var(--color-gray-200);
+  }
+
   &[aria-pressed='true'] {
     background: var(--color-white);
     color: var(--color-main-600);
